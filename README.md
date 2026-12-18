@@ -8,15 +8,15 @@ Data tersimpan di `localStorage` perangkat pengguna.
 
 | File | Fungsi |
 |---|---|
-| `index.html` | Aplikasi utama. Semua tertanam di dalamnya: CSS, font, ikon, manifest, dan pop-up instal. |
+| `index.html` | Aplikasi utama. CSS, font, dan pop-up instal tertanam di dalamnya. |
 | `sw.js` | Service worker untuk mode offline. Harus berupa file terpisah (aturan browser). |
-| `manifest.json` | Cadangan manifest. Opsional, karena `index.html` sudah membawa manifest sendiri. |
+| `manifest.json` | Manifest aplikasi. **Wajib**, dibutuhkan Chrome agar terpasang sebagai aplikasi (bukan pintasan). |
 | `icon-192.png`, `icon-512.png` | Ikon aplikasi. |
 | `icon-maskable-512.png` | Ikon adaptif Android. |
 | `apple-touch-icon.png` | Ikon layar utama iPhone/iPad (180×180). |
 | `README.md` | Panduan ini. |
 
-Minimal yang wajib diunggah: **`index.html` dan `sw.js`**.
+Semua file di atas (kecuali README) wajib diunggah ke akar repo, dalam satu folder yang sama.
 
 ## Deploy ke GitHub Pages (drag & drop)
 
