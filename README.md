@@ -79,3 +79,16 @@ memasangnya lagi agar ikon di layar utama berubah.
 Kalau suatu saat deploy ke Netlify, tambahkan `netlify.toml` dengan header
 `no-cache` untuk `sw.js` dan manifest. File itu belum disertakan karena
 GitHub Pages tidak memakainya.
+
+## Layar masuk (password)
+
+Saat pertama dibuka, aplikasi meminta email dan password. Email boleh diisi apa saja,
+yang diperiksa hanya password (huruf besar/kecil tidak berpengaruh). Setelah berhasil
+masuk, pengguna tetap masuk di perangkat itu, termasuk saat offline.
+
+Daftar password disimpan dalam bentuk hash SHA-256 di `index.html`, bukan teks biasa.
+Untuk mengganti atau menambah password, minta dibuatkan ulang `index.html`, lalu naikkan
+`VERSION` di `sw.js`.
+
+Catatan: pengaman ini berjalan di sisi browser, jadi cukup untuk membatasi pengguna
+umum, tetapi bukan pengaman tingkat server.

@@ -1,5 +1,5 @@
 // Naikkan VERSION setiap kali index.html diubah agar pembaruan langsung masuk.
-const VERSION = 'v1.0.2';
+const VERSION = 'v1.0.3';
 const CACHE = 'irob-' + VERSION;
 const CORE = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
